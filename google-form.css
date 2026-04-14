@@ -1,0 +1,129 @@
+body {
+  background-color: #f0ebf8;
+  margin: 0 auto;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 20px;
+  box-sizing: border-box;
+  color: #1f1f1f;
+  font-family: "Google Sans", Roboto, Arial, sans-serif;
+}
+a {
+  color: #0b57d0;
+  text-decoration: underline;
+}
+.required-mark {
+  color: #db372d;
+}
+.form-top,
+.form-card {
+  background-color: #ffffff;
+  width: 100%;
+  max-width: 640px;
+  border: 1px solid #dadada;
+  border-radius: 8px;
+  margin-bottom: 12px;
+  padding: 24px;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.1);
+}
+.form-top {
+  border-top: 10px solid #673ab7;
+}
+h1 {
+  font-size: 36px;
+  margin-bottom: 12px;
+  line-height: 1.2;
+}
+.form-top hr {
+  margin-left: -24px;
+  margin-right: -24px;
+  width: calc(100% + 48px);
+  border: 0;
+  border-top: 1px solid #dadada;
+  margin-top: 15px;
+  margin-bottom: 15px;
+}
+.form-card {
+  line-height: 2;
+}
+.text-input {
+  border: none;
+  border-bottom: 1px solid #dadada;
+  padding: 8px 0;
+  outline: none;
+  width: 100%;
+}
+.date-input {
+  border: none;
+  border-bottom: 1px solid #dadada;
+  padding: 8px 0;
+  outline: none;
+  width: auto;
+}
+small {
+  color: #757575;
+}
+select {
+  padding-right: 48px;
+  padding-left: 16px;
+  padding-top: 8px;
+  padding-bottom: 8px;
+  border: 1px solid #dadce0;
+  border-radius: 4px;
+  font-size: 14px;
+  color: #242424;
+}
+.btn-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 5px;
+  width: 100%;
+  max-width: 640px;
+}
+.submit-btn {
+  background-color: #673ab7;
+  color: white;
+  padding: 8px 24px;
+  border: 1px solid #dadada;
+  border-radius: 5px;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.1);
+  cursor: pointer;
+}
+.clear-btn {
+  color: #673ab7;
+  text-decoration: none;
+  cursor: pointer;
+}
+.text-left {
+  width: 100%;
+  max-width: 640px;
+  align-items: left;
+}
+.text-center {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.google-logo {
+  display: flex;
+  justify-content: center;
+  margin: 20px auto;
+  color: #70757a;
+}
+.google-logo a {
+  display: flex;
+  align-items: center;
+  text-decoration: none;
+  color: #70757a;
+  font-size: 22px;
+  gap: 4px;
+}
+.google-logo img {
+  height: 24px;
+  opacity: 0.6;
+}

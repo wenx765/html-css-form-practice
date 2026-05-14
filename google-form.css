@@ -56,6 +56,10 @@ h1 {
   padding: 8px 0;
   outline: none;
   width: 100%;
+  transition: border-color 0.25s ease-in-out;
+}
+.text-input:focus {
+  border-bottom: 1px solid #673ab7;
 }
 .date-input {
   border: none;
@@ -126,4 +130,17 @@ select {
 .google-logo img {
   height: 24px;
   opacity: 0.6;
+}
+
+.hint {
+  width: 100%;
+  display: flex;
+  justify-content: flex-end;
+}
+
+.hint-block {
+  color: #5f6368;
+  text-align: right;
+  cursor: pointer;
+  display: none;
 }

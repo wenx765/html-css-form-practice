@@ -3,9 +3,10 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>【homework】Google form</title>
+    <title>【練習】Google form</title>
     <link rel="stylesheet" href="reset.css" />
     <link rel="stylesheet" href="google-form.css" />
+    <script src="google-form.js" defer></script>
   </head>
   <body>
     <main>
@@ -16,17 +17,9 @@
             <p>僅供新尖兵 F2E02 表單切版練習作業</p>
             <hr />
             <p>
-              <a
-                href="https://accounts.google.com/v3/signin/identifier?continue=https%3A%2F%2Fdocs.google.com%2Fforms%2Fd%2Fe%2F1FAIpQLSeRMAUDqY6GEPiHotfXZQLvGOQgB1nLfxA_TW-uwlC5vb8CWQ%2Fviewform%3Ffbzx%3D-2961616896511229648&dsh=S-636263438%3A1775996954674966&flowName=GlifWebSignIn&flowEntry=ServiceLogin&ifkv=AT1y2_XWV1lOjWNprj6htAR2Grw-agXyYd6HIzhPYCTe04iEb0jRigNAwqzUW3rQufwHegcoW9kFZw"
-              >
-                登入 Google
-              </a>
+              <a href="#"> 登入 Google </a>
               即可儲存進度。
-              <a
-                href="https://accounts.google.com/v3/signin/identifier?continue=https%3A%2F%2Fdocs.google.com%2Fforms%2Fd%2Fe%2F1FAIpQLSeRMAUDqY6GEPiHotfXZQLvGOQgB1nLfxA_TW-uwlC5vb8CWQ%2Fviewform%3Ffbzx%3D-2961616896511229648&dsh=S-636263438%3A1775996954674966&flowName=GlifWebSignIn&flowEntry=ServiceLogin&ifkv=AT1y2_XWV1lOjWNprj6htAR2Grw-agXyYd6HIzhPYCTe04iEb0jRigNAwqzUW3rQufwHegcoW9kFZw"
-              >
-                瞭解詳情
-              </a>
+              <a href="#"> 瞭解詳情 </a>
             </p>
             <hr />
             <p class="required-mark">* 表示必填問題</p>
@@ -67,15 +60,22 @@
             />
           </div>
           <div class="form-card">
-            <p>喜歡的顏色</p>
-            <input type="radio" id="yellow" name="color" />
-            <label for="yellow">黃</label>
-            <br />
-            <input type="radio" id="green" name="color" />
-            <label for="green">綠</label>
-            <br />
-            <input type="radio" id="red" name="color" />
-            <label for="red">紅</label>
+            <div id="favorite-color-block">
+              <p>喜歡的顏色</p>
+              <input type="radio" id="yellow" name="color" />
+              <label for="yellow">黃</label>
+              <br />
+              <input type="radio" id="green" name="color" />
+              <label for="green">綠</label>
+              <br />
+              <input type="radio" id="red" name="color" />
+              <label for="red">紅</label>
+            </div>
+            <div class="hint">
+              <button type="button" id="hint-block" class="hint-block">
+                清除選取的項目
+              </button>
+            </div>
           </div>
           <div class="form-card">
             <p>喜歡吃的飲食類型</p>
@@ -132,10 +132,7 @@
           <p class="text-center">
             <small>
               這份表單很可疑嗎？
-              <a
-                href="https://drive.google.com/abuse?id=AKkXjoydXWY0mgYIjdBkcdDZLucty17BSF7IBJtYLVLaa39SegSoJEHHs-07XbfRApdQoJAK6ILK0OitJ556aac:0&docurl=https://docs.google.com/forms/d/e/1FAIpQLSeRMAUDqY6GEPiHotfXZQLvGOQgB1nLfxA_TW-uwlC5vb8CWQ/viewform"
-                >報告
-              </a>
+              <a href="#">報告 </a>
             </small>
           </p>
         </div>
@@ -143,9 +140,7 @@
     </main>
     <footer>
       <div class="google-logo">
-        <a
-          href="https://workspace.google.com/products/forms/?utm_source=product&utm_medium=forms_logo&utm_campaign=forms"
-        >
+        <a href="#">
           <img
             src="https://www.gstatic.com/images/branding/googlelogo/svg/googlelogo_dark_clr_74x24px.svg"
             alt="Google"

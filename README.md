@@ -1,4 +1,4 @@
-## 📋 Google Form 表單切版與動態互動
+## 📋 Google Form | 表單切版與動態互動練習
 
 本專案為原生 HTML5 表單元件的切版練習。透過純 CSS3 還原 Google 表單卡片式視覺，並結合 JavaScript 實作「清除選取項目」互動。
 
